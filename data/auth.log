@@ -1,0 +1,10 @@
+Dec 19 23:17:26 lab-server sshd[1000]: Failed password for admin from 203.0.113.50 port 51000 ssh2
+Dec 19 23:17:46 lab-server sshd[1001]: Failed password for admin from 203.0.113.50 port 51001 ssh2
+Dec 19 23:18:06 lab-server sshd[1002]: Failed password for admin from 203.0.113.50 port 51002 ssh2
+Dec 19 23:18:26 lab-server sshd[1003]: Failed password for admin from 203.0.113.50 port 51003 ssh2
+Dec 19 23:18:46 lab-server sshd[1004]: Failed password for admin from 203.0.113.50 port 51004 ssh2
+Dec 19 23:19:06 lab-server sshd[1005]: Failed password for admin from 203.0.113.50 port 51005 ssh2
+Dec 19 23:19:26 lab-server sshd[1006]: Failed password for admin from 203.0.113.50 port 51006 ssh2
+Dec 19 23:19:46 lab-server sshd[1007]: Failed password for admin from 203.0.113.50 port 51007 ssh2
+Dec 19 23:27:26 lab-server sshd[2000]: Failed password for developer from 198.51.100.25 port 52000 ssh2
+Dec 19 23:28:26 lab-server sshd[2001]: Failed password for developer from 198.51.100.25 port 52001 ssh2
